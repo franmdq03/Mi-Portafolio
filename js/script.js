@@ -21,8 +21,8 @@ function toggleLanguage() {
 /* --- TYPEWRITER --- */
 const textElement = document.getElementById('typewriter');
 const phrases = {
-    es: ["Palacios.", "Full Stack.", "Innovador.", "Eficiente."],
-    en: ["Palacios.", "Full Stack.", "Innovative.", "Efficient."]
+    es: ["Desarrollador.", "Full Stack.", "Innovador.", "Eficiente."],
+    en: ["Developer.", "Full Stack.", "Innovative.", "Efficient."]
 };
 
 let pIndex = 0, charIndex = 0, deleting = false;
